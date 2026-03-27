@@ -1,7 +1,8 @@
 import React from 'react'
 import SearchBox from './ui/SearchBox'
-import { Button } from '@mui/material'
+import { Avatar, Button } from '@mui/material'
 import { Bell, PlusIcon, Settings } from 'lucide-react'
+import Link from 'next/link'
 
 function Navbar() {
   return (
@@ -12,9 +13,12 @@ function Navbar() {
         <Button size='large' variant='contained' startIcon={<PlusIcon size={16} strokeWidth={3} />}>New Snippet</Button>
       </div>
       {/* USER */}
-      <div className='flex gap-6 text-white border-l px-8'>
+      <div className='flex items-center gap-6 text-white border-l px-8'>
           <Bell />
           <Settings />
+          <Link href="/login">
+          <Avatar sx={{ width: 32, height: 32 }} />
+          </Link>
       </div>
     </nav>
   )

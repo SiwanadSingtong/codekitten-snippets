@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
-import LayoutClient from "./LayoutClient";
 
 const inter = Inter({
-  subsets: ["latin"]
+  subsets: ["latin"],
+  variable: "--font-inter"
 })
 
 export const metadata: Metadata = {
@@ -23,9 +23,7 @@ export default function RootLayout({
       className={`${inter.className} h-full`}
     >
       <body className="min-h-screen flex flex-col">
-        <LayoutClient>
           {children}
-        </LayoutClient>
       </body>
     </html>
   );

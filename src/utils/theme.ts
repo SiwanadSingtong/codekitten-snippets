@@ -18,6 +18,14 @@ export const theme = createTheme({
                     color: "var(--color-neutral)"
                 }
             }
+        },
+        MuiTextField: {
+            styleOverrides: {
+                root: {
+                    backgroundColor: "var(--color-neutral)",
+                    color: "white"
+                }
+            }
         }
     }
 })

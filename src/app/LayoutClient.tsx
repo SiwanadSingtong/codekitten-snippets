@@ -25,7 +25,7 @@ export default function LayoutClient({
           <Sidebar />
           <div className="flex flex-col min-h-screen w-full bg-[#011426]">
             <Navbar />
-            <main className="grow *:h-full">{children}</main>
+            <main className="grow *:h-full *:p-6">{children}</main>
           </div>
         </div>
       </SnackbarProvider>
